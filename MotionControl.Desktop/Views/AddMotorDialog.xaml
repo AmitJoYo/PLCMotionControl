@@ -1,0 +1,60 @@
+<Window x:Class="MotionControl.Desktop.Views.AddMotorDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Add New Motor" 
+        Height="250" Width="450"
+        WindowStartupLocation="CenterOwner"
+        ResizeMode="NoResize"
+        WindowStyle="ToolWindow">
+    
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Axis Name -->
+        <StackPanel Grid.Row="0" Margin="0,0,0,15">
+            <TextBlock Text="Axis Name:" FontWeight="SemiBold" Margin="0,0,0,5"/>
+            <TextBox x:Name="AxisNameTextBox" 
+                     Style="{StaticResource InputTextBoxStyle}"
+                     Margin="0"/>
+        </StackPanel>
+
+        <!-- Description -->
+        <StackPanel Grid.Row="1" Margin="0,0,0,15">
+            <TextBlock Text="Description:" FontWeight="SemiBold" Margin="0,0,0,5"/>
+            <TextBox x:Name="DescriptionTextBox" 
+                     Style="{StaticResource InputTextBoxStyle}"
+                     Margin="0"/>
+        </StackPanel>
+
+        <!-- Help Text -->
+        <TextBlock Grid.Row="2" 
+                  Text="Examples: Axis4, RotaryAxis, ConveyorMotor" 
+                  FontSize="11" 
+                  Foreground="#666666"
+                  Margin="0,0,0,15"/>
+
+        <!-- Buttons -->
+        <StackPanel Grid.Row="4" 
+                   Orientation="Horizontal" 
+                   HorizontalAlignment="Right">
+            <Button Content="Add" 
+                   Click="AddButton_Click"
+                   Style="{StaticResource ActionButtonStyle}"
+                   Background="#4CAF50"
+                   Padding="25,8"
+                   Margin="0,0,10,0"/>
+            
+            <Button Content="Cancel" 
+                   Click="CancelButton_Click"
+                   Style="{StaticResource ActionButtonStyle}"
+                   Background="#757575"
+                   Padding="25,8"/>
+        </StackPanel>
+    </Grid>
+</Window>

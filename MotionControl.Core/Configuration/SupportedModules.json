@@ -1,0 +1,14 @@
+{
+  "PLC": [
+    {
+      "ClientType": "MotionClient.MotionClient,MotionClient",
+      "Protocol": "MQTTClient.MQTTProtocol,MQTTClient",
+      "ConnectionInfo": [
+        "localhost",
+        1883,
+        "PLC"
+      ],
+      "Mode": "Master"
+    }
+  ]
+}

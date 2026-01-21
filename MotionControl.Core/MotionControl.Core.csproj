@@ -1,0 +1,42 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <NoWarn>$(NoWarn);NU1701</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Local Project References -->
+    <ProjectReference Include="..\..\Services\Framework Clients 2.0\Framework.ClientsInterfaces.net20\ClientsInterfaces.csproj" />
+    <ProjectReference Include="..\..\Services\Framework Clients 2.0\Framework.ClientsManager.net20\ClientManager.csproj" />
+    <ProjectReference Include="..\..\Services\Framework Clients 2.0\Framework.MotionClient.net20\MotionClient.csproj" />
+    <ProjectReference Include="..\..\Services\Framework Clients 2.0\Framework.MQTTClient.net20\MQTTClient.csproj" />
+    <ProjectReference Include="..\..\Services\Framework Clients 2.0\Framework.IOClient.net20\IOClient.csproj" />
+
+    <!-- <PackageReference Include="Framework.MotionClient.net20" Version="2.0.0.6" /> -->
+
+    <!-- NuGet References (Disabled)
+    <PackageReference Include="Framework.ClientsInterfaces.net20" Version="3.4.1.124" />
+    <PackageReference Include="Framework.ClientManager.net20" Version="1.0.0.14" />
+    <PackageReference Include="Framework.MotionClient.net20" Version="2.0.0.4" />
+    <PackageReference Include="Framework.MQTTClient.net20" Version="2.0.0.311" />
+    <PackageReference Include="Framework.IOClient.net20" Version="2.0.0.257" />
+    -->
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="6.0.0" />
+    <PackageReference Include="MQTTnet" Version="4.3.1.873" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="Configuration\SupportedModules.json">
+      <Link>SupportedModules.json</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="Configuration\Motors.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

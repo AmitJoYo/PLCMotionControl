@@ -1,0 +1,20 @@
+{
+  "SimulationMode": false,
+  "Motors": [
+    {
+      "AxisName": "Sample X",
+      "Description": "X-Axis Motor",
+      "Enabled": true
+    },
+    {
+      "AxisName": "Sample Z",
+      "Description": "Z-Axis Motor",
+      "Enabled": true
+    },
+    {
+      "AxisName": "Sample Y",
+      "Description": "Y-Axis Motor",
+      "Enabled": true
+    }
+  ]
+}
